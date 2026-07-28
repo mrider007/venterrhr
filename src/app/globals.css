@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-plus-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card-bg: var(--card-bg);
+  --color-card-border: var(--card-border);
+  --color-gray-text: var(--gray-text);
+  --color-gray-light: var(--gray-light);
+  
+  --color-brand-purple: var(--purple);
+  --color-brand-purple-light: var(--purple-light);
+  --color-brand-purple-pale: var(--purple-pale);
+  --color-brand-purple-mid: var(--purple-mid);
+  --color-brand-pink: var(--pink);
+  --color-brand-steel: var(--steel);
+  --color-brand-gold: var(--gold);
+  --color-brand-green: var(--green);
+  --color-brand-red: var(--red);
+  --color-brand-orange: var(--orange);
+  --color-brand-cyan: var(--cyan);
+}
+
+:root {
+  --background: #F9F8FC;
+  --foreground: #1A1A2E;
+  --card-bg: #FFFFFF;
+  --card-border: #F3EEFF;
+  --gray-text: #6B7280;
+  --gray-light: #E5E7EB;
+  
+  --purple: #7C5CBF;
+  --purple-light: #8B5CF6;
+  --purple-pale: #F3EEFF;
+  --purple-mid: #DDD0F5;
+  --pink: #D63384;
+  --steel: #2E7D96;
+  --gold: #D4930D;
+  --green: #059669;
+  --red: #DC3545;
+  --orange: #E67E22;
+  --cyan: #06B6D4;
+}
+
+.dark {
+  --background: #09080F;
+  --foreground: #F5F3F7;
+  --card-bg: #13121F;
+  --card-border: #242235;
+  --gray-text: #9CA3AF;
+  --gray-light: #374151;
+  
+  --purple: #9A7FE6;
+  --purple-light: #A78BFA;
+  --purple-pale: #211A30;
+  --purple-mid: #3B3252;
+  --pink: #EC4899;
+  --steel: #38BDF8;
+  --gold: #F59E0B;
+  --green: #10B981;
+  --red: #EF4444;
+  --orange: #F97316;
+  --cyan: #22D3EE;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-plus-jakarta), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+@keyframes loading-slide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(300%); }
+}
+
+.animate-loading-bar {
+  animation: loading-slide 1.2s infinite linear;
+}
